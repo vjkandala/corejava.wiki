@@ -1,0 +1,56 @@
+
+Features of Java : 
+
+Object Oriented 
+Secured - jvm will verify proper byte code or not.
+Portable - Write Once run anywhere
+Multi Threaded
+
+Encapsulation - Data Hiding
+Abstraction - Hiding the implementation details showing functionality 
+Polymorphism - Exhibit different behaviors in different situation - Overload and Overriding
+Inheritance - Inheriting property from parent to child
+
+Reference : http://www.javamadesoeasy.com/2015/06/4-oops-object-oriented-programming.html
+
+Constructor : 
+
+1. Will have same Name of class with no return type
+
+2. Only access modifiers are allowed 
+
+3. No inheritance with constructors and constructor first statement will be super() or this().
+
+4. interface will not have constructors unlike abstract classes.
+
+5. Constructors can be overridden
+
+6. If Constructors throws runtime exceptions its fine but with checkedException need to be handled.
+
+Runtime Exception ex : 
+public final class Demo4 {
+    
+    Demo4() throws NullPointerException{
+        
+    }
+
+    public static void main(String args[]) {
+        Demo4 d = new Demo4();
+    }
+}
+
+Checked Exception : 
+public final class Demo4 {
+
+    Demo4() throws IOException{
+
+    }
+
+    public static void main(String args[]) {
+        try {
+            Demo4 d = new Demo4();
+        }catch (Exception ex){
+            
+        }
+    }
+}
