@@ -52,3 +52,58 @@ public final class Demo4 {
         }
     }
 }
+
+Abstraction Vs Interface 
+
+1. In Interface variable are public static final and method are public abstraction - 100 % abstraction but abstraction can have both abstract and implementation methods 
+
+2. Interface solves multiple inheritance / Diamond Problem
+
+3. Interface will not have constructors 
+
+4. By Default all interface are abstract.
+
+http://www.javamadesoeasy.com/2015/06/10-differences-between-interface-and.html
+
+Method Overloading vs Overriding 
+
+Overloading : 
+
+1. Same method name with different ordering of arguments
+
+2. Wont consider Access Specifier, Return types or exception
+
+3. overload can happen in same class or subclass both 
+
+4. Private, static and final methods can be overloaded
+
+http://www.javamadesoeasy.com/2015/06/method-overloading-in-java-in-detail.html
+
+Overidding : 
+
+1. Should have same method with same arguments 
+
+2. Consider access specifier, Return type and exception 
+
+3. Override happen in the subclass
+
+4. private/static/final class can't be overridden
+
+5. Restrictive access level can't impose to the access specifiers
+
+6. Method overriding by changing the return type, but only Covariant return type are allowed. 
+
+7. can throw exception - checked Exception, Unchecked Exception 
+
+Checked Exception - 
+Overriding method must not throw new or broader checked exception in java.
+though Overriding method may throw new narrower(subclass) of checked exception.
+
+Unchecked Exception/Runtime Exception - 
+Overriding method can throw any runtime exception in java.
+http://www.javamadesoeasy.com/2015/06/method-overriding-in-java-in-detail.html
+
+Difference between Overloading and overriding ?
+
+http://www.javamadesoeasy.com/2015/06/10-difference-between-method.html
+
