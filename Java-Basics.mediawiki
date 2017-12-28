@@ -40,15 +40,15 @@ public final class Demo4 {
 }
 
 Checked Exception : 
-public final class Demo4 {
 
+public final class Demo4 {
     Demo4() throws IOException{
     }
+
     public static void main(String args[]) {
         try {
             Demo4 d = new Demo4();
-        }catch (Exception ex){
-            
+        }catch (Exception ex){         
         }
     }
 }
