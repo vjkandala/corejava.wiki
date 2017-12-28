@@ -8,9 +8,17 @@
 
 5. Java Runtime Environment contains JVM, class libraries, and other supporting files. It does not contain any development tools such as compiler, debugger, but JDK contains compilers and debuggers.
 
-Reference - https://stackoverflow.com/questions/11547458/what-is-the-difference-between-jvm-jdk-jre-openjdk,
-https://www.edureka.co/blog/what-is-java/?utm_source=blog&utm_medium=left-menu&utm_campaign=java-tutorial,
+Reference - https://stackoverflow.com/questions/11547458/what-is-the-difference-between-jvm-jdk-jre-openjdk
+
+https://www.edureka.co/blog/what-is-java/?utm_source=blog&utm_medium=left-menu&utm_campaign=java-tutorial
+
 http://www.javamadesoeasy.com/2015/06/jvm-java-virtual-machine.html#a
+
 https://www.geeksforgeeks.org/jvm-works-jvm-architecture/
+
 http://javarevisited.blogspot.in/2012/12/how-classloader-works-in-java.html
+
+Heap - Young(Minor GC) / Old(Major GC) / Perm Generation (Full GC)
+
+References : http://www.javamadesoeasy.com/2016/10/what-are-young-old-tenured-and.html
 
