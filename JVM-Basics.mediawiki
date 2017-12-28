@@ -22,3 +22,10 @@ Heap - Young(Minor GC) / Old(Major GC) / Perm Generation (Full GC)
 
 References : http://www.javamadesoeasy.com/2016/10/what-are-young-old-tenured-and.html
 
+GC : Types - Serial / Parallel or ThroughtPut / CMS (Concurrent Mark Sweep) / G1 GC  
+
+http://www.baeldung.com/jvm-garbage-collectors
+
+https://blog.takipi.com/garbage-collectors-serial-vs-parallel-vs-cms-vs-the-g1-and-whats-new-in-java-8/
+
+https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/parallel.html
