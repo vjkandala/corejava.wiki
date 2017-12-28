@@ -1,0 +1,20 @@
+
+String 
+
+- > Immutable 
+
+-> Stored in the String pool/ Constant pool part of Heap 
+
+http://www.javamadesoeasy.com/2015/05/string-is-immutable-in-java.html
+https://stackoverflow.com/questions/22397861/why-is-string-immutable-in-java
+
+Custom Immutable Class : 
+
+1. Make class as final 
+
+2. Make variables are final and initialized via constructor.
+
+3. Allow only getters no setters
+
+http://www.javamadesoeasy.com/2015/05/creating-immutable-class-in-java.html
+
