@@ -107,3 +107,7 @@ Difference between Overloading and overriding ?
 
 http://www.javamadesoeasy.com/2015/06/10-difference-between-method.html
 
+Static : 
+
+http://www.javamadesoeasy.com/2015/05/static-keyword-in-java-variable-method.html
+
