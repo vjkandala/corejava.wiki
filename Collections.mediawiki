@@ -40,3 +40,10 @@ https://www.programcreek.com/2011/07/java-equals-and-hashcode-contract/
 
 https://newtechnobuzzz.blogspot.in/2014/07/how-hashmap-works-in-java.html
 
+HashMap Working : 
+
+https://www.youtube.com/watch?v=c3RVW3KGIIE
+
+http://javarevisited.blogspot.in/2011/02/how-hashmap-works-in-java.html
+
+http://javarevisited.blogspot.in/2016/01/how-does-java-hashmap-or-linkedhahsmap-handles.html
