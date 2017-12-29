@@ -128,3 +128,6 @@ Output :
 2 : Thread 0 
 3 : Thread 0 
 4 : Thread 0 
+
+Synchronisation - Synchronize method -- Synchronise block -- Static Synchronise method 
+
