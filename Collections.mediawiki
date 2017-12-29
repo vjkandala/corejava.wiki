@@ -32,4 +32,11 @@ http://javaconceptoftheday.com/fail-fast-and-fail-safe-iterators-in-java-with-ex
 HashMap <----> ArrayList 
 http://javaconceptoftheday.com/how-to-convert-hashmap-to-arraylist-in-java/
 
+Contract Between Equals and HashCode : 
+
+https://www.javabrahman.com/corejava/understanding-equals-and-hashcode-contract-when-using-collections-in-java/
+
+https://www.programcreek.com/2011/07/java-equals-and-hashcode-contract/
+
+https://newtechnobuzzz.blogspot.in/2014/07/how-hashmap-works-in-java.html
 
