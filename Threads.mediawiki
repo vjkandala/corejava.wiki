@@ -1,0 +1,122 @@
+
+Thread - Light weight subprocess, smallest unit of processing and lightweight.
+
+MultiTasking 
+
+  a. MultiProcessing
+  b. Multi Threading
+
+Multithreading - 
+ - Executing multiple thread simultaneously.
+ - Context switching between threads
+ - Shares the memory between threads.
+
+https://www.javatpoint.com/multithreading-in-java
+
+LifeCycle : New -- Runnable -- Blocking -- Running -- Terminated
+
+New - Thread instance is created 
+Runnable - Start method 
+Blocking - wait() / Sleep() / Notify() / NotifyAll()
+Running - Run Method()
+Terminated - dead state when its run() method exits.
+
+Two Ways to create - extends Thread / Runnable interface 
+
+Extend Thread 
+
+class Multi extends Thread{  
+public void run(){  
+System.out.println("thread is running...");  
+}  
+public static void main(String args[]){  
+Multi t1=new Multi();  
+t1.start();  
+ }  
+}  
+
+Implementing Runnable Interface 
+class Multi3 implements Runnable{  
+public void run(){  
+System.out.println("thread is running...");  
+}  
+  
+public static void main(String args[]){  
+Multi3 m1=new Multi3();  
+Thread t1 =new Thread(m1);  
+t1.start();  
+ }  
+}  
+
+ -- Each thread starts in a separate call stack.
+ -- Invoking the run() method from main thread, the run() method goes onto the current call stack rather than at the beginning of a new call stack.
+
+https://www.javatpoint.com/what-if-we-call-run()-method-directly
+
+Join Method - Waits for the current thread to die 
+
+t1.start();
+t1.join(); --- Waites for t1 thread to die then t2 and t3 executes 
+t2.start();
+t3.start()
+
+Daemon Thread - Provides services to User threads even called as background thread. Its life depend on the mercy of user threads i.e. when all the user threads dies, JVM terminates this thread automatically. Ex : GC, finalizer
+
+https://www.javatpoint.com/daemon-thread
+
+Thread Pool - Queue of  worker thread which run the tasks and once thread finish the task, it can reused for other task.
+
+https://www.javatpoint.com/java-thread-pool
+
+Synchronization : Provide control the access of multiple threads to any shared resource./ Provide restriction to the multiple threads accessing shared resources.
+
+Ex : 
+class ThreadExample extends Thread {
+
+    Test test;
+
+    ThreadExample(Test t){
+        this.test = t;
+    }
+
+    public void run(){
+        test.runner();
+    }
+
+}
+
+ class Test{
+
+    public void runner(){
+        for(int i =0;i< 5;i++){
+              System.out.println(i+":"+Thread.currentThread().getName());
+        }
+    }
+
+
+}
+public class Table {
+    public static  void main(String arg[]){
+        Test test1 = new Test();
+
+        ThreadExample t1 = new ThreadExample(test1);
+        ThreadExample t2 = new ThreadExample(test1);
+
+        t1.start();
+        t2.start();
+
+    }
+}
+
+Output : 
+
+0 : Thread 0 
+1 : Thread 0 
+0 : Thread 1 
+1 : Thread 1 
+2 : Thread 1 
+3 : Thread 1 
+4 : Thread 1 
+2 : Thread 0 
+3 : Thread 0 
+4 : Thread 0 
