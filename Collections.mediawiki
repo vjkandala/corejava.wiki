@@ -1,0 +1,35 @@
+
+Collections : 
+
+Iterable --> Collection --> List(Implements Random Access), Queue, Set 
+
+Map --> Doesn't have any Parent
+
+http://javaconceptoftheday.com/collection-framework-class-hierarchy/
+
+List : ArrayList, LinkedList, Vector
+
+http://javaconceptoftheday.com/collection-framework-list-interface/
+
+Set : HashSet, LinkedHashSet, SortedSet --> TreeSet
+
+http://javaconceptoftheday.com/collection-framework-set-interface/
+
+Map : HashMap, linkedHashMap, SortedMap --> TreeMap 
+
+http://javaconceptoftheday.com/java-collection-framework-map-interface/
+
+Queue : LinkedList, ProrityQueue ---------> LIFO
+
+http://javaconceptoftheday.com/collection-framework-queue-interface/
+
+Fail Fast Vs Fail Safe Iterator : 
+
+Once Iterator is created and iterating in the list but in the list when you try to add elements it throws concurrentModificationException.
+
+http://javaconceptoftheday.com/fail-fast-and-fail-safe-iterators-in-java-with-examples/
+
+HashMap <----> ArrayList 
+http://javaconceptoftheday.com/how-to-convert-hashmap-to-arraylist-in-java/
+
+
