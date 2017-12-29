@@ -40,6 +40,86 @@ https://www.programcreek.com/2011/07/java-equals-and-hashcode-contract/
 
 https://newtechnobuzzz.blogspot.in/2014/07/how-hashmap-works-in-java.html
 
+Ex : 
+
+public class Employee {
+    private String name;
+    private Integer age;
+
+    public Employee(String name, Integer age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    @Override
+    public boolean equals(Object obj){
+        if(this == obj){
+            return true;
+        }
+        if(!(obj instanceof Employee)){
+            return false;
+        }
+        if(this.name.equalsIgnoreCase(((Employee) obj).name)){
+            return true;
+        }
+        return false;
+
+    }
+
+    @Override
+    public int hashCode(){
+        int hash = 1;
+        hash = 31 * name.hashCode();
+        hash = hash + 31 * name.hashCode();
+        return hash;
+    }
+
+    //Getters and Setters for name and age go here
+
+    public String toString() {
+        return "Employee Name:" + this.name
+                + "  Age:" + this.age;
+    }
+}
+
+public class EqualsNHashCode {
+    public static void main(String args[]){
+        Employee emp1 = new Employee("Vijay",23);
+        Employee emp2 = new Employee("Kumar",30);
+        Employee emp3 = new Employee("Sanath",35);
+        HashMap<Employee,Integer>  map = new HashMap();
+        map.put(emp1,1);
+        map.put(emp2,2);
+        map.put(emp3,3);
+
+        System.out.println("Before Deletion");
+        System.out.println("-----------------------------------");
+        for(Map.Entry<Employee,Integer> mapEntry : map.entrySet()){
+            System.out.println(mapEntry.getKey());
+        }
+
+        map.remove(new Employee("Vijay",23));
+
+        System.out.println("After Deletion");
+        System.out.println("-----------------------------------");
+        for(Map.Entry<Employee,Integer> mapEntry : map.entrySet()){
+            System.out.println(mapEntry.getKey());
+        }
+    }
+}
+
+Output
+
+Before Deletion
+-----------------------------------
+Employee Name:Vijay  Age:23
+Employee Name:Kumar  Age:30
+Employee Name:Sanath  Age:35
+After Deletion
+-----------------------------------
+Employee Name:Kumar  Age:30
+Employee Name:Sanath  Age:35
+
 HashMap Working : 
 
 https://www.youtube.com/watch?v=c3RVW3KGIIE
@@ -50,3 +130,4 @@ http://javarevisited.blogspot.in/2016/01/how-does-java-hashmap-or-linkedhahsmap-
 
 Concurrent HashMap
 https://www.youtube.com/watch?v=APL28XpFP0c
+
