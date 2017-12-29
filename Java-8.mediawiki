@@ -1,0 +1,49 @@
+
+Features : 
+
+1. Default Method and Static Method 
+2. Functional Interfaces 
+3. Lamda Expression
+4. Method References 
+5. Stream API
+6. Date API 
+7. Optional
+
+http://www.baeldung.com/java-8-interview-questions
+https://www.journaldev.com/2389/java-8-features-with-examples
+
+Default and Static Method : 
+
+Default Method which can have Implementation in the interface and this method no need to override in the Implementation class.During Diamond Problem if both interface have same method then compiler makes sure it is overrides.
+
+https://www.journaldev.com/2752/java-8-interface-changes-static-method-default-method
+
+Functional Interfaces : 
+
+@Functional Interfaces makes sure we have only one abstract method which is used in the lambda express.
+
+http://www.logicbig.com/tutorials/core-java-tutorial/java-8-enhancements/java-functional-interfaces/
+
+Method References : 4 Types 
+a. Reference to Static Method - ContainingClass::methodName
+b. Reference to Object Method - containingInstance::methodName
+c. Reference to an Instance Method of an Object of a Particular Type - ContainingType::methodName
+d. Reference to Constructor - ClassName::new
+
+http://www.baeldung.com/java-8-new-features
+http://www.logicbig.com/tutorials/core-java-tutorial/java-8-enhancements/method-references/
+
+Lambda Expression : Lambda expressions are new alternative to anonymous classes with an obvious benefit of avoiding boilerplate code
+
+InterfaceWithOneMethod interfaceInstance = (Parameter List) -> {Method Body};
+
+http://www.logicbig.com/tutorials/core-java-tutorial/java-8-enhancements/lambda-expression/
+
+Stream :
+http://www.logicbig.com/tutorials/core-java-tutorial/java-util-stream/stream-api-intro/
+
+Difference between Sequential and Parallel Stream :
+
+http://www.logicbig.com/tutorials/core-java-tutorial/java-util-stream/sequential-vs-parallel/
+
+
