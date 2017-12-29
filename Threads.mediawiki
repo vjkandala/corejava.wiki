@@ -170,3 +170,7 @@ public class Table {
 DeadLock : 
 
 https://www.javatpoint.com/deadlock-in-java
+
+InterThread Communication : 
+
+https://www.javatpoint.com/inter-thread-communication-example
