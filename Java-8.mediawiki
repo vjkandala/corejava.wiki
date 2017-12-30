@@ -46,4 +46,16 @@ Difference between Sequential and Parallel Stream :
 
 http://www.logicbig.com/tutorials/core-java-tutorial/java-util-stream/sequential-vs-parallel/
 
+Functional Style vs Imperative Style : 
 
+Imperative Style 
+
+for(String name : listOfString){
+ System.out.println("name")
+}
+
+Functional Style 
+
+listOfString.forEach(System.out::println);
+
+https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yEEZl
