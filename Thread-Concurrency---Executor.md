@@ -45,6 +45,14 @@ Main thread of application,  which calls CountDownLatch.await() will wait until 
 
 One of the disadvantage of CountDownLatch is that its not reusable once count reaches to zero you can not use CountDownLatch any more, but don't worry Java concurrency API has another concurrent utility called CyclicBarrier for such requirements.
 
+Yes, you understood correctly.  CountDownLatch works in latch principle, main thread will wait until gate is open. One thread waits for n number of threads specified while creating CountDownLatch in Java.
+
+Any thread, usually main thread of application, which calls CountDownLatch.await() will wait until count reaches zero or its interrupted by another thread. All other thread are required to do count down by calling CountDownLatch.countDown() once they are completed or ready.
+
+As soon as count reaches zero, Thread awaiting starts running. One of the disadvantages/advantages of CountDownLatch is that it's not reusable once count reaches to zero you can not use CountDownLatch any more.
+
+https://stackoverflow.com/questions/17827022/how-is-countdownlatch-used-in-java-multithreading
+
 http://javarevisited.blogspot.com/2012/07/countdownlatch-example-in-java.html
 
 https://www.youtube.com/watch?v=Jzh3ZQc2kb8&t=56s
