@@ -39,8 +39,26 @@ ScheduledExecutorService fixedScheduledExecutorService = Executors.newScheduledT
 
 CountDownLatch : 
 
-http://www.javamadesoeasy.com/2015/03/countdownlatch-in-java.html
+CountDownLatch works in latch principle,  main thread will wait until count reaches Zero. 
+
+Main thread of application,  which calls CountDownLatch.await() will wait until count reaches zero or its interrupted by another Thread. 
+
+One of the disadvantage of CountDownLatch is that its not reusable once count reaches to zero you can not use CountDownLatch any more, but don't worry Java concurrency API has another concurrent utility called CyclicBarrier for such requirements.
+
+http://javarevisited.blogspot.com/2012/07/countdownlatch-example-in-java.html
+
+https://www.youtube.com/watch?v=Jzh3ZQc2kb8&t=56s
 
 Cyclic Barrier : 
+
+CyclicBarrier it also the does the same thing but there is different you can not reuse CountDownLatch once the count reaches zero.
+
+We can reuse CyclicBarrier by calling reset() method which resets Barrier to its initial State. 
+
+CountDownLatch is a good for one-time events like application start-up time and CyclicBarrier can be used to in case of the recurrent event e.g. concurrently calculating a solution of the big problem etc.
+
+http://javarevisited.blogspot.com/2012/07/cyclicbarrier-example-java-5-concurrency-tutorial.html
+
+https://www.youtube.com/watch?v=r1PdmOLrfc4&t=38s
 
 http://www.javamadesoeasy.com/2015/03/cyclicbarrier-in-java.html
