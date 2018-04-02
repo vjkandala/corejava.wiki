@@ -59,3 +59,6 @@ Functional Style
 listOfString.forEach(System.out::println);
 
 https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yEEZl
+
+Map Reduce : 
+http://www.java67.com/2016/09/map-reduce-example-java8.html
