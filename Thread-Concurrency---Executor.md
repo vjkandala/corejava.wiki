@@ -70,3 +70,8 @@ http://javarevisited.blogspot.com/2012/07/cyclicbarrier-example-java-5-concurren
 https://www.youtube.com/watch?v=r1PdmOLrfc4&t=38s
 
 http://www.javamadesoeasy.com/2015/03/cyclicbarrier-in-java.html
+
+Completable Future : 
+
+https://www.youtube.com/watch?v=ImtZgX1nmr8 - Nice Explanation
+
