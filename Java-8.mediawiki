@@ -62,3 +62,9 @@ https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yE
 
 Map Reduce : 
 http://www.java67.com/2016/09/map-reduce-example-java8.html
+
+Java 8 Streams with Examples(ZaneAcademy)
+https://www.youtube.com/watch?v=CaERsnos5p4&list=PLSM8fkP9ppPoiRtiyZA9ryXSg6LtyNb-3&index=3
+
+Difference Between PartioningBy and GroupingBy
+https://www.youtube.com/watch?v=R57Nv_yD9xU
