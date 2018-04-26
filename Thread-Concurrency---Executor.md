@@ -74,4 +74,4 @@ http://www.javamadesoeasy.com/2015/03/cyclicbarrier-in-java.html
 Completable Future : 
 
 https://www.youtube.com/watch?v=ImtZgX1nmr8 - Nice Explanation
-
+https://www.callicoder.com/java-8-completablefuture-tutorial/
