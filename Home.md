@@ -16,3 +16,11 @@ Java Basics
            b. Object Oriented
 	c. Secured
             d. Portable 
+
+Basic Oops Concepts : 
+1. Class - Blueprint of an Entity (https://www.tutorialspoint.com/java/java_object_classes.htm)
+2. Object - creates instances based on the class which has both state(variable) and behavior(Method).
+3. Abstraction - Hiding Internal things and showing the functionality.(https://www.journaldev.com/12496/oops-concepts-java-example).
+4. Encapsulation -  used for access restriction to a class members and methods.(https://www.journaldev.com/12496/oops-concepts-java-example)
+5. Inheritance - Inheriting from properties and behaviours from parent to child
+6. Abstraction - object behaves differently in different situations(https://www.journaldev.com/12496/oops-concepts-java-example)
