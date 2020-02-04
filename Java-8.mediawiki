@@ -71,3 +71,6 @@ https://www.youtube.com/watch?v=R57Nv_yD9xU
 
 Java 8 Basics :
 https://www.youtube.com/watch?v=YgLBOV9MJRI&list=PLSg8jHkYTg9H70Okvb5M7iWAk3EPpTn_q
+
+Java 8 :
+https://www.journaldev.com/2774/java-8-stream
