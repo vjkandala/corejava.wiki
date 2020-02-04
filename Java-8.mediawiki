@@ -74,3 +74,6 @@ https://www.youtube.com/watch?v=YgLBOV9MJRI&list=PLSg8jHkYTg9H70Okvb5M7iWAk3EPpT
 
 Java 8 :
 https://www.journaldev.com/2774/java-8-stream
+
+Reduce :
+https://www.geeksforgeeks.org/stream-reduce-java-examples/
