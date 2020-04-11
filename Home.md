@@ -24,3 +24,4 @@ Basic Oops Concepts :
 4. Encapsulation -  used for access restriction to a class members and methods.(https://www.journaldev.com/12496/oops-concepts-java-example)
 5. Inheritance - Inheriting from properties and behaviours from parent to child
 6. Abstraction - object behaves differently in different situations(https://www.journaldev.com/12496/oops-concepts-java-example)
+Nice Explanation (http://chiragkanzariya.blogspot.com/2012/11/oops-concept-with-real-world-example.html)
