@@ -29,3 +29,7 @@ http://www.baeldung.com/jvm-garbage-collectors
 https://blog.takipi.com/garbage-collectors-serial-vs-parallel-vs-cms-vs-the-g1-and-whats-new-in-java-8/
 
 https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/parallel.html
+
+Best Video for GC : https://www.youtube.com/watch?v=UnaNQgzw4zY&ab_channel=Ranjithramachandran
+
+https://www.baeldung.com/jvm-garbage-collectors
