@@ -44,3 +44,8 @@ https://www.journaldev.com/17794/java-files-nio-files-class
 		 inputStream.close();
 
 	} 
+
+
+Interview : https://www.java67.com/2020/02/40-java-io-and-files-interview-questions-answers.html
+
+
