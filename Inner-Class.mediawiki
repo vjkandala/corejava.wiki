@@ -9,3 +9,6 @@ Local Inner Class - Defined inside the method
 Anonymous Inner Class - No need of explicit use of extends keyword.
 
 http://www.javamadesoeasy.com/2015/06/inner-class-nested-class-static-local.html
+
+Interview :
+https://javaconceptoftheday.com/java-interview-questions-on-nested-classes/
