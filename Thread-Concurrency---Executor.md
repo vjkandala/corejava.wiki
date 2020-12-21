@@ -18,7 +18,7 @@ Ways to create Pools - https://www.youtube.com/watch?v=sIkG0X4fqs4&list=PLhfHPmP
 
 // Creates a single thread ExecutorService
 
-ExecutorService singleExecutorService = Executors.newSingleThreadExecutor();
+ExecutorService singleExecutorService = Executors.newSingleThreadExecutor(); - Uses Blocking Queue
 
 // Creates a single thread ScheduledExecutorService
 
@@ -26,7 +26,7 @@ ScheduledExecutorService singleScheduledExecutorService = Executors.newSingleThr
 
 // Creates an ExecutorService that use a pool of 10 threads
 
-ExecutorService fixedExecutorService = Executors.newFixedThreadPool(10);
+ExecutorService fixedExecutorService = Executors.newFixedThreadPool(10); - Uses Blocking Queue
 
 // Creates an ExecutorService that use a pool that creates threads on demand
 // And that kill them after 60 seconds if they are not used
@@ -35,7 +35,7 @@ ExecutorService onDemandExecutorService = Executors.newCachedThreadPool();
 
 // Creates a ScheduledExecutorService that use a pool of 5 threads
 
-ScheduledExecutorService fixedScheduledExecutorService = Executors.newScheduledThreadPool(5);
+ScheduledExecutorService fixedScheduledExecutorService = Executors.newScheduledThreadPool(5); - Uses Delay Queue
 
 CountDownLatch : 
 
