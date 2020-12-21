@@ -177,3 +177,12 @@ https://www.javatpoint.com/inter-thread-communication-example
 
 Thread - Join - 04-Feb
 https://www.youtube.com/watch?v=b3C3ODumC24&list=PLsyeobzWxl7rmuFYRpkqLanwoG4pQQ7oW&index=6
+
+Four way we can solve Data Inconsistency Issue : 
+
+https://www.journaldev.com/1061/thread-safety-in-java
+
+1. Volatile(Visibility) and Atomic(Increment) - https://www.youtube.com/watch?v=WH5UvQJizH0&list=PLhfHPmPYPPRk6yMrcbfafFGSbE2EPK_A6&ab_channel=DefogTech
+2. Concurrent HashMap
+3. Synchronized
+4. Locks Package 
