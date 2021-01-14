@@ -22,7 +22,21 @@ Basic Oops Concepts :
 2. Object - creates instances based on the class which has both state(variable) and behavior(Method).
 3. Abstraction - Hiding Internal things and showing the functionality.(https://www.journaldev.com/12496/oops-concepts-java-example).
 4. Encapsulation -  used for access restriction to a class members and methods.(https://www.journaldev.com/12496/oops-concepts-java-example)
-5. Inheritance - Inheriting from properties and behaviours from parent to child
+5. Inheritance - Inheriting from properties and behaviours from parent to child - IS A Relationship
 6. Ploymorphism- object behaves differently in different situations(https://www.journaldev.com/12496/oops-concepts-java-example)
+7. Association - Two Types - Aggregation(Loose Couple) and Composition(Tight Coupled)
+https://javarevisited.blogspot.com/2014/02/ifference-between-association-vs-composition-vs-aggregation.html#axzz6jXWifmQA
+
+ex: //Composition - Tight Coupled
+	private final Files files;
+	
+	Test(){
+		files = new Files();
+	}
+	
+     // Aggregate - Loose Coupled
+	private List<Files> fileList;
+	
+
 
 Nice Explanation (http://chiragkanzariya.blogspot.com/2012/11/oops-concept-with-real-world-example.html)
