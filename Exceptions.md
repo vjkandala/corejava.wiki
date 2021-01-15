@@ -16,3 +16,6 @@ UnChecked Exception -
 Difference between throw and throws 
 
 http://www.javamadesoeasy.com/2015/05/exceptions-tutorial-in-java-in-detail_14.html
+
+Custom Exception for checked and uNchecked Exception
+https://www.baeldung.com/java-new-custom-exception
