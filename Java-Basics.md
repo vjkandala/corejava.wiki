@@ -104,6 +104,8 @@ though Overriding method may throw new narrower(subclass) of checked exception.
 Overriding method can throw any runtime exception in java.
 http://www.javamadesoeasy.com/2015/06/method-overriding-in-java-in-detail.html
 
+https://beginnersbook.com/2014/01/exception-handling-in-method-overriding-with-example/#:~:text=Rule%3A%20An%20overriding%20method%20(the,class)%20throws%20exceptions%20or%20not.&text=The%20overriding%20method%20can%20throw,declared%20in%20the%20overridden%20method.
+
 * Difference between Overloading and overriding ?
 
 http://www.javamadesoeasy.com/2015/06/10-difference-between-method.html
