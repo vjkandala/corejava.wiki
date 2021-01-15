@@ -1,19 +1,19 @@
 
 Features of Java : 
 
-Object Oriented 
-Secured - jvm will verify proper byte code or not.
-Portable - Write Once run anywhere
-Multi Threaded
+* Object Oriented 
+* Secured - jvm will verify proper byte code or not.
+* Portable - Write Once run anywhere
+* Multi Threaded
 
-Encapsulation - Data Hiding
-Abstraction - Hiding the implementation details showing functionality 
-Polymorphism - Exhibit different behaviors in different situation - Overload and Overriding
-Inheritance - Inheriting property from parent to child
+* Encapsulation - Data Hiding
+* Abstraction - Hiding the implementation details showing functionality 
+* Polymorphism - Exhibit different behaviors in different situation - Overload and Overriding
+* Inheritance - Inheriting property from parent to child
 
 Reference : http://www.javamadesoeasy.com/2015/06/4-oops-object-oriented-programming.html
 
-Constructor : 
+* Constructor : 
 
 1. Will have same Name of class with no return type
 
@@ -53,7 +53,7 @@ public final class Demo4 {
     }
 }
 
-Abstraction Vs Interface 
+* Abstraction Vs Interface 
 
 1. In Interface variable are public static final and method are public abstraction - 100 % abstraction but abstraction can have both abstract and implementation methods 
 
@@ -65,9 +65,9 @@ Abstraction Vs Interface
 
 http://www.javamadesoeasy.com/2015/06/10-differences-between-interface-and.html
 
-Method Overloading vs Overriding 
+* Method Overloading vs Overriding 
 
-Overloading : 
+* Overloading : 
 
 1. Same method name with different ordering of arguments
 
@@ -79,7 +79,7 @@ Overloading :
 
 http://www.javamadesoeasy.com/2015/06/method-overloading-in-java-in-detail.html
 
-Overidding : 
+* Overidding : 
 
 1. Should have same method with same arguments 
 
@@ -95,19 +95,20 @@ Overidding :
 
 7. can throw exception - checked Exception, Unchecked Exception 
 
-Checked Exception - 
+* Checked Exception - 
+
 Overriding method must not throw new or broader checked exception in java.
 though Overriding method may throw new narrower(subclass) of checked exception.
 
-Unchecked Exception/Runtime Exception - 
+* Unchecked Exception/Runtime Exception - 
 Overriding method can throw any runtime exception in java.
 http://www.javamadesoeasy.com/2015/06/method-overriding-in-java-in-detail.html
 
-Difference between Overloading and overriding ?
+* Difference between Overloading and overriding ?
 
 http://www.javamadesoeasy.com/2015/06/10-difference-between-method.html
 
-Static : 
+* Static : 
 
 http://www.javamadesoeasy.com/2015/05/static-keyword-in-java-variable-method.html
 
