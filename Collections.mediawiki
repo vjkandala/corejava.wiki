@@ -133,3 +133,11 @@ https://www.youtube.com/watch?v=APL28XpFP0c
 Nice Explanation
 https://itsromiljain.medium.com/curious-case-of-concurrenthashmap-90249632d335
 
+Difference between HashTable and Collections.SynchronisedMap 
+1. On each of the method for these classes  using synchronised block, entire method will be blocked
+
+2.COllection.SynchronisedMap returns Map where we can perform operation but in case HashTable we cant.
+
+		Map<String, String> m = Collections.synchronizedMap(hashMap);
+
+
