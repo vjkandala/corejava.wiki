@@ -25,10 +25,10 @@ Functional Interfaces :
 http://www.logicbig.com/tutorials/core-java-tutorial/java-8-enhancements/java-functional-interfaces/
 
 Method References : 4 Types 
-a. Reference to Static Method - ContainingClass::methodName
-b. Reference to Object Method - containingInstance::methodName
-c. Reference to an Instance Method of an Object of a Particular Type - ContainingType::methodName
-d. Reference to Constructor - ClassName::new
+* a. Reference to Static Method - ContainingClass::methodName
+* b. Reference to Object Method - containingInstance::methodName
+* c. Reference to an Instance Method of an Object of a Particular Type - ContainingType::methodName
+* d. Reference to Constructor - ClassName::new
 
 http://www.baeldung.com/java-8-new-features
 http://www.logicbig.com/tutorials/core-java-tutorial/java-8-enhancements/method-references/
