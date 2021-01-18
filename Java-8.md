@@ -1,13 +1,13 @@
 
 Features : 
 
-1. Default Method and Static Method 
-2. Functional Interfaces 
-3. Lamda Expression
-4. Method References 
-5. Stream API
-6. Date API 
-7. Optional
+* 1. Default Method and Static Method 
+* 2. Functional Interfaces 
+* 3. Lamda Expression
+* 4. Method References 
+* 5. Stream API
+* 6. Date API 
+* 7. Optional
 
 http://www.baeldung.com/java-8-interview-questions
 https://www.journaldev.com/2389/java-8-features-with-examples
