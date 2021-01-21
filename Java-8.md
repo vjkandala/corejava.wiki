@@ -77,3 +77,7 @@ https://www.journaldev.com/2774/java-8-stream
 
 Reduce :
 https://www.geeksforgeeks.org/stream-reduce-java-examples/
+
+https://www.baeldung.com/java-8-sort-lambda
+
+https://mkyong.com/java8/java-8-how-to-sort-list-with-stream-sorted/
