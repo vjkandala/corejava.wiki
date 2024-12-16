@@ -114,3 +114,26 @@ http://www.javamadesoeasy.com/2015/06/10-difference-between-method.html
 
 http://www.javamadesoeasy.com/2015/05/static-keyword-in-java-variable-method.html
 
+Two Types of Variables : 
+1. Static - Class Level Variables
+2. Non Static - Object Level Variables 
+
+For example, let's say we are working on a banking application. Non-static variables on a bank account
+
+would be account number. For example 123 and 456 or two different account numbers and balance, each account
+
+will have its own balance, 5000 in one account and 10000 in one account.
+
+So non-static variables are different for each object. They are object level variables.
+
+Each object will have its own values for the non-static variables. Whereas static variables, for example
+
+the bank name is common.
+
+Let's say we are developing this application for Chase Bank.
+
+Then the banks name would be Chase, which is common across accounts.
+
+So this is static.
+
+https://gehc2.udemy.com/course/corejavamadeeasy/learn/lecture/5585364#overview
